@@ -1,4 +1,4 @@
-import { Outlet } from 'react-router'
+import { NavLink, Outlet } from 'react-router'
 import '../css-pages/ShellLayout.css'
 
 const ShellLayout = () => {
@@ -7,7 +7,15 @@ const ShellLayout = () => {
         <>
 
             <header>
-                <h1>Hello World</h1>
+                
+                <h1>Portfolio</h1>
+
+                <nav>
+
+                    <NavLink to='/'>Projects</NavLink>
+
+                </nav>
+
             </header>
 
             <main>
