@@ -17,9 +17,25 @@ const Project = () => {
 
     return (
         project !== undefined ?
-            <>
-                Questto è il progetto "{project.name}"
-            </> : 
+            <div id='project'>
+
+                <h2>
+                    {project.name}
+                </h2>
+
+                <span>Type: { project.type.name }</span>
+
+                <span>Technologies: 
+                    {project.technologies.map(technlogy => (
+                        technlogy.name += ' '
+                    ))}
+                </span>
+                
+                <span>Period: {project.period}</span>
+
+                <span>Summary: {project.summary}</span>
+
+            </div> : 
         'project not found'
     )
 
