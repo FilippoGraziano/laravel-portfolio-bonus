@@ -14,29 +14,47 @@ const Project = () => {
             .catch(err => console.error(err))
     }, [])
 
+    const inProgres = (project !== undefined && project.in_progress === 1);
+    const borderColor = inProgres ? '#ffc107' : '#198754';
 
     return (
         project !== undefined ?
             <div id='project'>
 
-                <h2>
-                    {project.name}
-                </h2>
+                <h2>My project</h2>
 
-                <span>Type: { project.type.name }</span>
+                <div id="card" style={{ borderColor: borderColor }}>
 
-                <span>Technologies: 
-                    {project.technologies.map(technlogy => (
-                        technlogy.name += ' '
-                    ))}
-                </span>
-                
-                <span>Period: {project.period}</span>
+                    <h3 style={{ borderColor: borderColor }}>
+                        {project.name}
+                    </h3>
 
-                <span>Summary: {project.summary}</span>
+                    <ul>
+                        {project.technologies.map(technlogy => (
 
-            </div> : 
-        'project not found'
+                            <li key={technlogy.id} style={{ backgroundColor: `${technlogy.color}` }}>
+                                {technlogy.name}
+                            </li>
+
+                        ))}
+                    </ul>
+
+                    <span>"{project.type.name}" development</span>
+
+                    <span>
+                        {project.period} of work (
+                        <span style={{ color: borderColor }}>
+                            {inProgres ? `Still working` : `Project Completed`}
+                        </span>)
+                    </span>
+
+                    <h4>Summary</h4>
+                    <p>{project.summary}</p>
+
+                </div>
+
+            </div> :
+            'project not found'
     )
 
 }

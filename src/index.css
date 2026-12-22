@@ -8,6 +8,8 @@
 /* root */
 :root {
   --border-color: #e3e3e3;
+  --completed-color: #198754;
+  --inProgress-color: #ffc107;
 }
 
 /* utilities */
@@ -30,8 +32,8 @@
 
 html {
   font-family: "Roboto", sans-serif;
-  color: #7a7a7a;
-  font-size: 14px;
+  color: #282828;
+  font-size: 13px;
 }
 
 h1 {

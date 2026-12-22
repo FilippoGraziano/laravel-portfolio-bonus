@@ -1,7 +1,57 @@
 #project {
 
-    span {
-        display: block;
-        margin-bottom: 15px;
+    #card {
+        border: 1px solid;
+        border-radius: 12px;
+        position: relative;
+        padding: 20px;
+        margin-top: 15px;
+
+        h3 {
+            border: 1px solid;
+            border-radius: 12px;
+            background-color: white;
+            padding: 5px 10px;
+            display: inline-block;
+            position: absolute;
+            left: 50%;
+            top: 0;
+            translate: -50% -50%;
+        }
+
+        h4 {
+            margin-bottom: 5px;
+        }
+
+        ul {
+            list-style: none;
+            margin-bottom: 15px;
+            display: flex;
+
+            li {
+                color: white;
+                border-radius: 10px;
+                padding: 4px 7px;
+                font-size: 10px;
+                margin-right: 5px;
+            }
+
+        }
+
+        >span {
+            display: block;
+            margin-bottom: 15px;
+        }
+
+        span:last-child {
+            margin-bottom: 0;
+        }
+
+        p {
+            border: 2px solid var(--border-color);
+            border-radius: 8px;
+            padding: 10px;
+        }
     }
+
 }
