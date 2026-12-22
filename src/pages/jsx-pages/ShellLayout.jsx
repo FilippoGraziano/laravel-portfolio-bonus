@@ -4,25 +4,27 @@ import '../css-pages/ShellLayout.css'
 const ShellLayout = () => {
 
     return (
-        <>
+        <div id='shell-layout'>
 
             <header>
-                
-                <h1>Portfolio</h1>
 
-                <nav>
+                <div className="container">
+                    <h1>Portfolio</h1>
 
-                    <NavLink to='/'>Projects</NavLink>
+                    <nav>
 
-                </nav>
+                        <NavLink to='/'>Projects</NavLink>
+
+                    </nav>
+                </div>
 
             </header>
 
-            <main>
+            <main className='container'>
                 <Outlet />
             </main>
 
-        </>
+        </div>
     )
 
 }

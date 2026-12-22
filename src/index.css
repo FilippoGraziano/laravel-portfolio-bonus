@@ -1,7 +1,31 @@
 
-/* css reset */
+/* reset */
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+}
+
+/* root */
+:root {
+  --border-color: #e3e3e3;
+}
+
+/* utilities */
+.container {
+  margin: 0 auto;
+  max-width: 1080px;
+}
+
+
+/* -------------------------------------------------------------------------------- */
+
+html {
+  font-family: "Roboto", sans-serif;
+  color: #7a7a7a;
+  font-size: 14px;
+}
+
+h1 {
+  color: black;
 }
