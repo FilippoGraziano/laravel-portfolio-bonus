@@ -19,7 +19,16 @@ const Projects = () => {
             <div>
                 {projects !== undefined && projects.map(project => (
 
-                    <Link key={project.id} to={`/${project.id}`}>{project.name}</Link>
+                    <Link key={project.id} to={`/${project.id}`}>
+                        {project.name}
+                    
+                        {project.in_progress === 1 ? 
+                            <span style={{ backgroundColor: "#ffc107" }} className="badge"></span> : 
+                            <span style={{ backgroundColor: "#198754" }} className="badge"></span>
+                        }
+
+                        
+                    </Link>
 
                 ))}
             </div>
